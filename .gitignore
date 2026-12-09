@@ -1,0 +1,15 @@
+# Cấu hình DB riêng cho từng host (chứa mật khẩu thật)
+config/db.host.php
+
+# Nhật ký email mô phỏng & ảnh tải lên khi chạy thử
+storage/*.txt
+storage/*.log
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/.htaccess
+
+# Tệp báo cáo Word & tệp nén/tạm trên Windows/macOS
+*.docx
+*.zip
+.DS_Store
+Thumbs.db

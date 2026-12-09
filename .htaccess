@@ -1,0 +1,13 @@
+DirectoryIndex index.php index.html
+Options -Indexes
+
+# Chặn truy cập trực tiếp qua trình duyệt vào tệp nhạy cảm hoặc cấu hình
+<FilesMatch "\.(sql|bat|md|log|htaccess)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
